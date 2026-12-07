@@ -62,9 +62,11 @@
 </td>
 <td width="50%" valign="top">
 
-### 🛒 [Feite Selection](https://github.com/yuanzeli695-byte/feite-selection)
+### 🛒 Feite Selection
 
-一个给亚马逊美国站做选品的小工具。把商品资料收集过来，按条件筛一遍，再把候选商品整理成 Excel。
+面向亚马逊美国站的选品工作台，覆盖商品数据采集、候选筛选、历史记录校验与 Excel 报表导出。
+
+🔒 私有仓库
 
 </td>
 </tr>
