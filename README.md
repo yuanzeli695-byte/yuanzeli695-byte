@@ -1,8 +1,8 @@
 <div align="center">
 
-# 👋 李沅泽
+# 👋 Lyz1ng
 
-[![GitHub](https://img.shields.io/badge/GitHub-yuanzeli695--byte-181717?logo=github&logoColor=white)](https://github.com/yuanzeli695-byte)
+[![GitHub](https://img.shields.io/badge/GitHub-Lyz1ng-181717?logo=github&logoColor=white)](https://github.com/yuanzeli695-byte)
 [![Profile README](https://img.shields.io/badge/Profile-README-0A66C2?logo=readme&logoColor=white)](https://github.com/yuanzeli695-byte/yuanzeli695-byte)
 
 </div>
